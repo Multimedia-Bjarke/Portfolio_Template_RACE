@@ -1,14 +1,24 @@
 import { Route, Routes } from "react-router";
 import Home from "./pages/Home";
 import Links from "./pages/Links";
+import About from "./pages/About";
+import Clients from "./pages/Clients";
+import Contact from "./pages/Contact";
+import Nav from "./components/Nav";
 
 function App() {
   return (
-    <Routes>
-      {/* Routes go here */}
-      <Route path="/" element={<Home />} />
-      <Route path="/links" element={<Links />} />
-    </Routes>
+    <>
+      <Nav />
+      <Routes>
+        {/* Routes go here */}
+        <Route path="/" element={<Home />} />
+        <Route path="/links" element={<Links />} />
+        <Route path="/clients" element={<Clients />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+      </Routes>
+    </>
   );
 }
 
